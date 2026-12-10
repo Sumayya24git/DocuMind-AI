@@ -150,6 +150,17 @@ Current test status: **5 core module tests passed.**
 - Implement advanced document filtering.
 - Improve evaluation of answer accuracy and retrieval quality.
 
+- ## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](assets/dashboard.png)
+
+### PDF Upload
+![PDF Upload](assets/upload.png)
+
+### AI Chat
+![AI Chat](assets/assetsai_chat.png)
+
 ## Project Status
 
 Under Development.
