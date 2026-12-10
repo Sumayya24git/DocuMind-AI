@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+
+# Environment Variables
+.env
+.env.*
+
+# ChromaDB
+chroma_db/
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Testing
+.pytest_cache/
+.coverage
+
+# System Files
+.DS_Store
+Thumbs.db
+# PDF Documents
+*.pdf
+**/chroma_db/
