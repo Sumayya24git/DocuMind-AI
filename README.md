@@ -2,6 +2,25 @@
 
 An AI-powered application that allows users to upload PDF documents and ask questions about their content. The application uses Retrieval-Augmented Generation (RAG) to retrieve relevant information and generate context-based answers using a locally running Large Language Model.
 
+- ## 📸 Project Screenshots
+
+### Dashboard
+![Dashboard](assets/dashboard.png)
+
+### PDF Upload
+![PDF Upload](assets/upload.png)
+
+### AI Chat
+![AI Chat](assets/assetsai_chat.png)
+
+## Project Status
+
+Under Development.
+
+Built as a hands-on project to explore Generative AI, Retrieval-Augmented Generation, semantic search and local Large Language Models.
+
+
+
 ## Features
 
 - Upload PDF documents through a Streamlit interface.
@@ -148,19 +167,3 @@ Current test status: **5 core module tests passed.**
 - Implement advanced document filtering.
 - Improve evaluation of answer accuracy and retrieval quality.
 
-- ## 📸 Project Screenshots
-
-### Dashboard
-![Dashboard](assets/dashboard.png)
-
-### PDF Upload
-![PDF Upload](assets/upload.png)
-
-### AI Chat
-![AI Chat](assets/assetsai_chat.png)
-
-## Project Status
-
-Under Development.
-
-Built as a hands-on project to explore Generative AI, Retrieval-Augmented Generation, semantic search and local Large Language Models.
