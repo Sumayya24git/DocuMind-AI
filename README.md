@@ -1,4 +1,4 @@
-# AI PDF Question Answering Assistant
+# DocuMind AI – PDF Question Answering Assistant
 
 An AI-powered application that allows users to upload PDF documents and ask questions about their content. The application uses Retrieval-Augmented Generation (RAG) to retrieve relevant information and generate context-based answers using a locally running Large Language Model.
 
