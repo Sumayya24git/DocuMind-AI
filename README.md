@@ -82,10 +82,8 @@ AI_PDF_ASSISTANT/
 
 ### 1. Clone the repository
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd AI_PDF_ASSISTANT
-```
+git clone https://github.com/Sumayya24git/DocuMind-AI.git
+cd DocuMind-AI
 
 ### 2. Create a virtual environment
 
